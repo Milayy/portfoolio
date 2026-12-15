@@ -17,3 +17,6 @@ Mila Nadezda Melderi IT-portfoolio Rakvere Ametikooli IT25 koolitöö jaoks. Leh
 4. Teekonnale saab lisada täpsed kooliaastad ja Tamsalu kooli ametliku nime, kui need on teada. Blenderi tööde pildid ja täieliku CV saab lisada siis, kui Mila enda materjalid on valmis.
 
 JavaScripti saab kontrollida käsuga `node --check app.js`. Kohalikuks eelvaateks käivita selles kaustas `python3 -m http.server 8000` ning ava `http://localhost:8000`.
+
+- `oskused.html` — oskuste detailvaade ja tasemete selgitus.
+- Dokumentatsiooni sektsioon asub avalehel.
